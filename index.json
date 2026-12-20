@@ -1,0 +1,810 @@
+[
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 1,
+  "t": "Emar Intro",
+  "a": "مقدمة",
+  "f": "audio/g1/pb/u1_intro.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 1,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u1_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 1,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u1_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 1,
+  "t": "Exercise 3 · Song",
+  "a": "التمرين 3 · أغنية",
+  "f": "audio/g1/pb/u1_ex3_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 1,
+  "t": "Exercise 4",
+  "a": "التمرين 4",
+  "f": "audio/g1/pb/u1_ex4.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 2,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u2_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 2,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u2_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 2,
+  "t": "Exercise 5 · Song",
+  "a": "التمرين 5 · أغنية",
+  "f": "audio/g1/pb/u2_ex5_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 3,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u3_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 3,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u3_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 3,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u3_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 3,
+  "t": "Exercise 5 · Song",
+  "a": "التمرين 5 · أغنية",
+  "f": "audio/g1/pb/u3_ex5_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 3,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u3_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 4,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u4_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 4,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u4_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 4,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u4_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 5,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u5_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 5,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u5_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 6,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u6_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 6,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u6_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 6,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u6_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 6,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u6_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 6,
+  "t": "Exercise 7 · Song",
+  "a": "التمرين 7 · أغنية",
+  "f": "audio/g1/pb/u6_ex7_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 7,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u7_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 7,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u7_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 7,
+  "t": "Exercise 4 · Song",
+  "a": "التمرين 4 · أغنية",
+  "f": "audio/g1/pb/u7_ex4_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 7,
+  "t": "Exercise 4",
+  "a": "التمرين 4",
+  "f": "audio/g1/pb/u7_ex4.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 7,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u7_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 8,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u8_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 8,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u8_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 8,
+  "t": "Exercise 4 · Song",
+  "a": "التمرين 4 · أغنية",
+  "f": "audio/g1/pb/u8_ex4_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 8,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u8_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 9,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u9_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 9,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u9_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 9,
+  "t": "Exercise 4 · Song",
+  "a": "التمرين 4 · أغنية",
+  "f": "audio/g1/pb/u9_ex4_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 9,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u9_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 10,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u10_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 10,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u10_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 11,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u11_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 11,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u11_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 11,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u11_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 11,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u11_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 12,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u12_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 12,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u12_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 12,
+  "t": "Exercise 4",
+  "a": "التمرين 4",
+  "f": "audio/g1/pb/u12_ex4.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 12,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u12_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 12,
+  "t": "Exercise 7 · Song",
+  "a": "التمرين 7 · أغنية",
+  "f": "audio/g1/pb/u12_ex7_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 13,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u13_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 13,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u13_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 13,
+  "t": "Exercise 5 · Song",
+  "a": "التمرين 5 · أغنية",
+  "f": "audio/g1/pb/u13_ex5_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 13,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u13_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 14,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u14_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 14,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u14_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 14,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u14_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 15,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u15_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 15,
+  "t": "Exercise 4",
+  "a": "التمرين 4",
+  "f": "audio/g1/pb/u15_ex4.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 16,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u16_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 16,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u16_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 16,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u16_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 16,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u16_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u17_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u17_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 4 · Song",
+  "a": "التمرين 4 · أغنية",
+  "f": "audio/g1/pb/u17_ex4_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 4",
+  "a": "التمرين 4",
+  "f": "audio/g1/pb/u17_ex4.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u17_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u17_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 17,
+  "t": "Exercise 7",
+  "a": "التمرين 7",
+  "f": "audio/g1/pb/u17_ex7.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 18,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u18_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 18,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u18_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 18,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u18_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 19,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u19_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 19,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u19_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 19,
+  "t": "Exercise 3",
+  "a": "التمرين 3",
+  "f": "audio/g1/pb/u19_ex3.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 19,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u19_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 20,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u20_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 21,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u21_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 21,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u21_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 21,
+  "t": "Exercise 6",
+  "a": "التمرين 6",
+  "f": "audio/g1/pb/u21_ex6.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 22,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u22_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 22,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u22_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 22,
+  "t": "Exercise 4 · Song",
+  "a": "التمرين 4 · أغنية",
+  "f": "audio/g1/pb/u22_ex4_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 22,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u22_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 23,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u23_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 23,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u23_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 23,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u23_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 24,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u24_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 24,
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/u24_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 24,
+  "t": "Exercise 5",
+  "a": "التمرين 5",
+  "f": "audio/g1/pb/u24_ex5.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 24,
+  "t": "Exercise 6 · Song",
+  "a": "التمرين 6 · أغنية",
+  "f": "audio/g1/pb/u24_ex6_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 25,
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/u25_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": 25,
+  "t": "Exercise 5 · Song",
+  "a": "التمرين 5 · أغنية",
+  "f": "audio/g1/pb/u25_ex5_song.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph1",
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/ph1_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph1",
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/ph1_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph2",
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/ph2_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph2",
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/ph2_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph3",
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/ph3_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph3",
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/ph3_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph4",
+  "t": "Exercise 1",
+  "a": "التمرين 1",
+  "f": "audio/g1/pb/ph4_ex1.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "ph4",
+  "t": "Exercise 2",
+  "a": "التمرين 2",
+  "f": "audio/g1/pb/ph4_ex2.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "st",
+  "t": "Story 1 · Bumbo",
+  "a": "القصة 1",
+  "f": "audio/g1/pb/story1_bumbo.mp3"
+ },
+ {
+  "gr": 1,
+  "bk": "pb",
+  "u": "st",
+  "t": "Story 2 · Little Red Riding Hood",
+  "a": "القصة 2",
+  "f": "audio/g1/pb/story2_little_red_riding_hood.mp3"
+ }
+]
