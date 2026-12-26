@@ -472,7 +472,7 @@ try{ap(ld())}catch(e){}
 .adv-p{position:absolute;top:8px;left:12px;right:12px;display:flex;gap:4px;z-index:6;pointer-events:none}
 .adv-p i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}
 .adv-p b{display:block;height:100%;width:0;background:#fff}
-.adv-p i.d b{width:100%}.adv-p i.c b{animation:advp 6s linear forwards}
+.adv-p i.d b{width:100%}.adv-p i.c b{animation:advp 4s linear forwards}
 @keyframes advp{from{width:0}to{width:100%}}
 .adv.ps .adv-p i.c b{animation-play-state:paused}
 .adv-ar{position:absolute;top:50%;z-index:7;width:34px;height:34px;margin-top:-17px;border-radius:50%;border:0;background:rgba(0,0,0,.4);color:#fff;font-size:20px;line-height:1;padding:0;display:none}
@@ -4666,6 +4666,8 @@ const ADG=["linear-gradient(135deg,#ea580c,#fbbf24)","linear-gradient(135deg,#1d
 const adE=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function adUrl(u){u=String(u||"").trim();if(!u)return"";if(!/^[a-z][a-z0-9+.-]*:/i.test(u))u="https://"+u;return/^https?:\/\/[^\s"'<>]+$/i.test(u)?u:""}
 function adNum(n){let d=String(n||"").replace(/\D/g,"");if(!d)return"";if(d.startsWith("00"))d=d.slice(2);else if(d.startsWith("0"))d="963"+d.slice(1);return d.length>=8&&d.length<=15?d:""}
+function adVid(a){const m=JSON.stringify(a.links||[]).match(/https:\/\/[^"\\\s<>']+\.(mp4|webm)(\?[^"\\\s<>']*)?/i);return m?'<video muted loop playsinline preload="metadata" src="'+m[0]+'" style="width:100%;height:100%;object-fit:cover"></video>':""}
+setInterval(function(){document.querySelectorAll("#adbar .adv-s video").forEach(function(v){const on=v.closest(".adv-s").classList.contains("on")&&v.offsetParent&&!document.hidden;if(on&&v.paused)v.play().catch(function(){});else if(!on&&!v.paused)v.pause()})},800);
 function adImgOk(s){return typeof s==="string"&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/.test(s)?s:""}
 function adLb(u){let h="";try{h=new URL(u).hostname.replace(/^www\./,"")}catch(e){}
 const m=[["instagram.com","📸 إنستغرام"],["facebook.com","📘 فيسبوك"],["fb.com","📘 فيسبوك"],["youtube.com","▶️ يوتيوب"],["youtu.be","▶️ يوتيوب"],["tiktok.com","🎵 تيك توك"],["t.me","✈️ تيليغرام"],["telegram.me","✈️ تيليغرام"],["x.com","✖️ منصة X"],["twitter.com","✖️ منصة X"],["linkedin.com","💼 لينكدإن"],["snapchat.com","👻 سناب شات"],["wa.me","💬 واتساب"],["whatsapp.com","💬 واتساب"],["play.google.com","📱 متجر Google Play"],["apps.apple.com","📱 App Store"],["maps.google.com","📍 الموقع على الخريطة"],["goo.gl","📍 الموقع"],["maps.app.goo.gl","📍 الموقع على الخريطة"]];
@@ -4684,13 +4686,14 @@ let h="";
 if(L.length){h+='<div class="adv" id="adv" tabindex="0" role="button" aria-roledescription="carousel" aria-label="إعلانات. اضغط للتواصل مع المعلن">';
 if(L.length>1)h+='<div class="adv-p" aria-hidden="true">'+L.map(()=>"<i><b></b></i>").join("")+'</div><button type="button" class="adv-ar r" data-n="-1" aria-label="السابق">›</button><button type="button" class="adv-ar l" data-n="1" aria-label="التالي">‹</button>';
 h+='<div class="adv-st">'+L.map((a,i)=>{const im=a.promo?"":adImgOk(a.img),bg=a.promo?'background:linear-gradient(135deg,#0b1230 0%,#1a2a6c 55%,#d9a93f 135%)':(im?'background-image:url(\''+im+'\')':'background:'+ADG[(a.bg|0)%ADG.length]);
-return'<div class="adv-s'+(i===adI?" on":"")+'" role="group" aria-roledescription="slide" aria-label="'+(i+1)+' من '+L.length+'"><div class="adv-bg" style="'+bg+'"></div><div class="adv-in"><span class="adv-tag">'+(a.promo?'مساحة إعلانية':'إعلان'+(a.name?' · '+adE(a.name):''))+'</span><h3 class="adv-ti">'+adE(a.title)+'</h3>'+(a.text?'<p class="adv-tx">'+adE(a.text)+'</p>':'')+'<span class="adv-cta">'+(a.promo?'تواصل معنا ›':'تواصل الآن ›')+'</span></div></div>'}).join("")+'</div></div>'}
+return'<div class="adv-s'+(i===adI?" on":"")+'" role="group" aria-roledescription="slide" aria-label="'+(i+1)+' من '+L.length+'"><div class="adv-bg" style="'+bg+'">'+adVid(a)+'</div><div class="adv-in"><span class="adv-tag">'+(a.promo?'مساحة إعلانية':'إعلان'+(a.name?' · '+adE(a.name):''))+'</span><h3 class="adv-ti">'+adE(a.title)+'</h3>'+(a.text?'<p class="adv-tx">'+adE(a.text)+'</p>':'')+'<span class="adv-cta">'+(a.promo?'تواصل معنا ›':'تواصل الآن ›')+'</span></div></div>'}).join("")+'</div></div>'}
 if(own)h+='<div class="adv-own"><button type="button" class="adv-ob" data-man="1">📢 إدارة الإعلانات ('+ADS.length+')</button></div>';
 bar.innerHTML=h;bar.classList.toggle("hide",!adHm);
 if(L.length>1){adSeg();adRun()}}
 
-function adSeg(){const P=document.querySelectorAll("#adbar .adv-p i");P.forEach(x=>x.classList.remove("c"));void document.body.offsetWidth;P.forEach((x,i)=>{x.classList.toggle("d",i<adI);if(i===adI)x.classList.add("c")})}
-function adRun(){clearTimeout(adT);if(adRM&&ADV.length>1)adT=setTimeout(()=>adGo(adI+1,1),8000)}
+function adSeg(){const P=document.querySelectorAll("#adbar .adv-p i");P.forEach(x=>x.classList.remove("c"));void document.body.offsetWidth;P.forEach((x,i)=>{x.classList.toggle("d",i<adI);if(i===adI){const b=x.querySelector("b");if(b)b.style.animationDuration=adSec(ADV[adI])+"s";x.classList.add("c")}})}
+function adSec(a){const n=a&&+a.sec;return n>=3&&n<=15?n:4}
+function adRun(){clearTimeout(adT);if(adRM&&ADV.length>1)adT=setTimeout(()=>adGo(adI+1,1),adSec(ADV[adI])*1000)}
 function adPs(on){const v=$c("adv");if(!v)return;v.classList.toggle("ps",on);if(adRM){if(on)clearTimeout(adT);else adRun()}}
 function adGo(n,dir){const st=document.querySelector("#adbar .adv-st");if(!st)return;const S=Array.from(st.children);if(S.length<2)return;
 n=(n+S.length)%S.length;if(n===adI)return;dir=dir||1;const cur=S[adI],nx=S[n];
@@ -4722,6 +4725,7 @@ return'<div class="adf"><h3 style="text-align:center;margin:4px 0">'+(a?"✏️ 
 +'<label>رقم الواتساب</label><input type="tel" id="adf_wa" dir="ltr" placeholder="+9639xxxxxxxx أو 09xxxxxxxx" value="'+adE(a&&a.wa)+'">'
 +'<label>رقم الهاتف للاتصال والحفظ</label><input type="tel" id="adf_ph" dir="ltr" placeholder="يُستخدم رقم الواتساب إن تُرك فارغًا" value="'+adE(a&&a.phone)+'"><small>الرقم الذي يبدأ بـ 0 يُعتبر سوريًا (+963). لغير ذلك اكتب الرمز الدولي مثل +90…</small>'
 +'<label>روابط (حتى 3: إنستغرام، فيسبوك، موقع، يوتيوب…)</label>'+[0,1,2].map(i=>'<input type="url" id="adf_l'+i+'" dir="ltr" placeholder="https://" value="'+adE(L[i])+'">').join("")
++'<label>مدة ظهور الشريحة بالثواني</label><select id="adf_s">'+[3,4,6,8,10,15].map(n=>'<option value="'+n+'"'+(n===adSec(a)?' selected':'')+'>'+n+' ثوانٍ</option>').join("")+'</select>'
 +'<label>مدة الإعلان بالأيام</label><input type="number" id="adf_d" min="1" max="365" inputmode="numeric" value="'+(a?(a.days||7):7)+'"><div class="chips">'+[1,3,7,14,30,60].map(d=>'<button type="button" class="chip" data-ad="chip" data-d="'+d+'">'+d+' يوم</button>').join("")+'</div>'
 +(a?'<label style="font-weight:600"><input type="checkbox" id="adf_r"> ابدأ العدّ من الآن (إعادة تشغيل المدة)</label>':'')
 +'<p id="adf_m" class="sub" style="color:var(--no)"></p><button class="pr" data-ad="save">💾 '+(a?"حفظ التعديلات":"نشر الإعلان")+'</button><button class="lv" data-ad="list" style="margin-top:8px">⬅️ رجوع للقائمة</button></div>'}
@@ -4756,7 +4760,7 @@ let days=parseInt(v("adf_d"),10);if(!(days>=1))days=1;if(days>365)days=365;
 const old=adEd,now=Date.now(),re=old&&$c("adf_r")&&$c("adf_r").checked,start=(old&&!re)?(old.start||now):now;
 const id=old?old.id:"a"+now.toString(36)+Math.random().toString(36).slice(2,5);
 const o={name:name,title:title,text:v("adf_x"),img:adImgD||"",bg:adBgI,wa:wa,phone:ph,links:links,days:days,start:start,exp:start+days*ADD,on:old?old.on!==false:true,t:old?(old.t||now):now};
-m.style.color="var(--mu)";m.textContent="جارٍ النشر…";
+m.style.color="var(--mu)";const sec=parseInt(v("adf_s"),10)||4;if(sec!==4)o.sec=sec; m.textContent="جارٍ النشر…";
 const r=await adWait(A.setDoc(A.doc(fs,"ads",id),o),8000);
 adEd=null;const ov=$c("adm");ov.dataset.v="";adManO();toast(r==="slow"?"⏳ سيُنشر الإعلان عند عودة الاتصال":"✅ تم نشر الإعلان لمدة "+days+" يوم")}
 
