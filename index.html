@@ -4686,7 +4686,7 @@ const adLive=a=>!!a&&a.on!==false&&(a.exp||0)>Date.now();
 const adDays=a=>Math.max(0,Math.ceil(((a.exp||0)-Date.now())/ADD));
 
 function adSync(force){if(!adOn)return;const bar=$c("adbar");if(!bar)return;
-const L=ADS.filter(adLive).sort((a,b)=>(a.t||0)-(b.t||0)).concat([ADP]),own=isT();
+const L=ADS.filter(adLive).sort((a,b)=>(b.t||0)-(a.t||0)).concat([ADP]),own=isT();
 const sig=L.map(a=>[a.id,a.name,a.title,a.text,a.exp,(a.img||"").length,a.bg,a.wa,a.phone,(a.links||[]).join(",")].join("|")).join("#")+"/"+(own?1:0)+"/"+ADS.length;
 if(!force&&sig===adSig){bar.classList.toggle("hide",!adHm||(!L.length&&!own));return}
 adSig=sig;const keep=ADV[adI]&&ADV[adI].id;ADV=L;adI=Math.max(0,L.findIndex(a=>a.id===keep));
